@@ -36,7 +36,7 @@ Google Fonts – Nunito
 
 Clone the repository:
 
-git clone https://github.com/your-username/landing-page.git
+git clone https://github.com/fauziahsan/landing-page.git
 
 
 Open index.html in your browser.
